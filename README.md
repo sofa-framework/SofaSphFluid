@@ -39,3 +39,4 @@ LGPL refers to the GNU Lesser General Public License as published by the Free So
 
 If this work is useful for your industrial application, your [support](https://www.sofa-framework.org/consortium/support-us/) would be most welcome.
 
+FALSE DIFF
