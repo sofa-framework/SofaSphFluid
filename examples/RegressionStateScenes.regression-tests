@@ -3,7 +3,7 @@
 # USE UNDERSCORES ("_") INSTEAD.
 
 ### References relative path ###
-../regression/references
+$REGRESSION_DIR/references/plugins/SofaSPHFluid/
 
 ### Sph Plugin ###
 SPHFluidForceField.scn 100 1e-4 1 1
